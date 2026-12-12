@@ -31,7 +31,7 @@ _Updated 2026-12-11._
 |--:|---|--:|---|---|
 | 1 | [titojankowski](https://github.com/titojankowski) | 13.1B | Squad Rider | claude-code agy |
 | 2 | [jcnossen](https://github.com/jcnossen) | 9.3B | Squad Rider | claude-code agy codex |
-| 3 | [RP-Jam](https://github.com/RP-Jam) | 716.5M | Tadpole Rider | claude-code codex |
+| 3 | [RP-Jam](https://github.com/RP-Jam) | 770.9M | Tadpole Rider | claude-code codex |
 | 4 | [eugeneotto](https://github.com/eugeneotto) | 1.3M | Tadpole Rider | codex |
 <!-- board:end -->
 
