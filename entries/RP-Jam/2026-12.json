@@ -1,12 +1,12 @@
 {
   "handle": "RP-Jam",
   "month": "2026-12",
-  "total_tokens": 824093690,
-  "input_tokens": 154598,
-  "output_tokens": 3480578,
-  "cache_creation_input_tokens": 23772955,
-  "cache_read_input_tokens": 796685559,
-  "messages": 3894,
+  "total_tokens": 904690449,
+  "input_tokens": 156178,
+  "output_tokens": 5651407,
+  "cache_creation_input_tokens": 45755499,
+  "cache_read_input_tokens": 853127365,
+  "messages": 5019,
   "models": [
     "claude-fable-5-2",
     "claude-haiku-5-5",
@@ -16,7 +16,7 @@
     "gpt-6.2-sol"
   ],
   "sources": {
-    "claude-code": 823338381,
+    "claude-code": 903935140,
     "codex": 755309
   },
   "source": "tools/count.py",
