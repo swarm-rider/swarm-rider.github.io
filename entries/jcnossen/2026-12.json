@@ -1,12 +1,12 @@
 {
   "handle": "jcnossen",
   "month": "2026-12",
-  "total_tokens": 11237844296,
-  "input_tokens": 133071482,
-  "output_tokens": 46131310,
-  "cache_creation_input_tokens": 108183941,
-  "cache_read_input_tokens": 10950457563,
-  "messages": 47062,
+  "total_tokens": 11517929790,
+  "input_tokens": 138562503,
+  "output_tokens": 47635468,
+  "cache_creation_input_tokens": 110371915,
+  "cache_read_input_tokens": 11221359904,
+  "messages": 48094,
   "models": [
     "claude-fable-5-2",
     "claude-haiku-5-5",
@@ -16,15 +16,17 @@
     "gemini-4-hydrogen-tiered-high",
     "gemini-4-hydrogen-tiered-xhigh",
     "gemini-4-neon-high",
+    "gemini-4-neon-low",
     "gemini-4-neon-medium",
+    "gpt-5.6-luna",
     "gpt-6.2-astra",
     "gpt-6.3-astra"
   ],
   "sources": {
-    "agy": 3322980850,
-    "claude-code": 6880925012,
-    "codex": 1033938434
+    "agy": 3523186370,
+    "claude-code": 6975447875,
+    "codex": 1019295545
   },
   "source": "tools/count.py",
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
