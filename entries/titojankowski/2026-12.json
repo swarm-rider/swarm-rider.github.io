@@ -1,12 +1,12 @@
 {
   "handle": "titojankowski",
   "month": "2026-12",
-  "total_tokens": 26685186878,
-  "input_tokens": 728125716,
-  "output_tokens": 265396938,
-  "cache_creation_input_tokens": 683900841,
-  "cache_read_input_tokens": 25007763383,
-  "messages": 227825,
+  "total_tokens": 27505896551,
+  "input_tokens": 728139159,
+  "output_tokens": 272088302,
+  "cache_creation_input_tokens": 711769100,
+  "cache_read_input_tokens": 25793899990,
+  "messages": 234635,
   "models": [
     "claude-fable-5-2",
     "claude-haiku-5-5",
@@ -27,9 +27,9 @@
   ],
   "sources": {
     "agy": 12486344346,
-    "claude-code": 14198842532
+    "claude-code": 15019552205
   },
   "source": "tools/count.py",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "note": "Swarm Rider raids: rival TEA builds + referee"
 }
