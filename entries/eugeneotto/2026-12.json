@@ -1,20 +1,20 @@
 {
   "handle": "eugeneotto",
   "month": "2026-12",
-  "total_tokens": 116107365,
-  "input_tokens": 2592980,
-  "output_tokens": 219361,
+  "total_tokens": 128419396,
+  "input_tokens": 2822063,
+  "output_tokens": 239627,
   "cache_creation_input_tokens": 0,
-  "cache_read_input_tokens": 113295024,
-  "messages": 923,
+  "cache_read_input_tokens": 125357706,
+  "messages": 1029,
   "models": [
     "codex-auto-review",
     "gpt-6.2-sol",
     "gpt-6.3-astra"
   ],
   "sources": {
-    "codex": 116107365
+    "codex": 128419396
   },
   "source": "tools/count.py",
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
