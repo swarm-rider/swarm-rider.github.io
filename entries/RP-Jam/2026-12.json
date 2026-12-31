@@ -1,21 +1,22 @@
 {
   "handle": "RP-Jam",
   "month": "2026-12",
-  "total_tokens": 1182675351,
-  "input_tokens": 14458,
-  "output_tokens": 7809622,
-  "cache_creation_input_tokens": 69533466,
-  "cache_read_input_tokens": 1105317805,
-  "messages": 6783,
+  "total_tokens": 1217087059,
+  "input_tokens": 14790,
+  "output_tokens": 7887173,
+  "cache_creation_input_tokens": 70849590,
+  "cache_read_input_tokens": 1138335506,
+  "messages": 6916,
   "models": [
     "claude-fable-5-2",
     "claude-haiku-5-5",
     "claude-opus-5-5",
+    "claude-opus-5-6",
     "claude-sonnet-5-5"
   ],
   "sources": {
-    "claude-code": 1182675351
+    "claude-code": 1217087059
   },
   "source": "tools/count.py",
-  "updated": "2026-12-29"
+  "updated": "2026-12-31"
 }
