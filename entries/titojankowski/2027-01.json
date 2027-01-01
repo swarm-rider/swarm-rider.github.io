@@ -1,0 +1,21 @@
+{
+  "handle": "titojankowski",
+  "month": "2027-01",
+  "total_tokens": 702848706,
+  "input_tokens": 23362839,
+  "output_tokens": 6314783,
+  "cache_creation_input_tokens": 11768853,
+  "cache_read_input_tokens": 661402231,
+  "messages": 4992,
+  "models": [
+    "claude-opus-5-5",
+    "claude-opus-5-6",
+    "gemini-4-neon-high"
+  ],
+  "sources": {
+    "agy": 303068651,
+    "claude-code": 399780055
+  },
+  "source": "tools/count.py",
+  "updated": "2027-01-01"
+}
