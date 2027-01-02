@@ -4,7 +4,7 @@ AI coding tokens burned in December 2026: Claude Code, Claude Cowork, Codex, Cur
 
 ### December 2026
 
-_Updated 2027-01-01._
+_Updated 2027-01-02._
 
 | # | Rider | Tokens | Level | Tools |
 |--:|---|--:|---|---|

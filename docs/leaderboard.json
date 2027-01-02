@@ -16,25 +16,47 @@
   ],
   "entries": [
     {
+      "handle": "jcnossen",
+      "month": "2027-01",
+      "total_tokens": 200359187,
+      "input_tokens": 3974480,
+      "output_tokens": 434716,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 195949991,
+      "messages": 1480,
+      "models": [
+        "gemini-4-neon-high",
+        "gpt-6.3-astra"
+      ],
+      "sources": {
+        "agy": 11261671,
+        "codex": 189097516
+      },
+      "source": "tools/count.py",
+      "updated": "2027-01-02"
+    },
+    {
       "handle": "titojankowski",
       "month": "2027-01",
-      "total_tokens": 702848706,
-      "input_tokens": 23362839,
-      "output_tokens": 6314783,
-      "cache_creation_input_tokens": 11768853,
-      "cache_read_input_tokens": 661402231,
-      "messages": 4992,
+      "total_tokens": 2501459830,
+      "input_tokens": 53798618,
+      "output_tokens": 20536679,
+      "cache_creation_input_tokens": 46929766,
+      "cache_read_input_tokens": 2380194767,
+      "messages": 16786,
       "models": [
+        "claude-haiku-5-5",
         "claude-opus-5-5",
         "claude-opus-5-6",
+        "claude-sonnet-5-6",
         "gemini-4-neon-high"
       ],
       "sources": {
-        "agy": 303068651,
-        "claude-code": 399780055
+        "agy": 800464830,
+        "claude-code": 1700995000
       },
       "source": "tools/count.py",
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "handle": "eugeneotto",
@@ -54,7 +76,7 @@
         "codex": 128419396
       },
       "source": "tools/count.py",
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "handle": "RP-Jam",
@@ -76,7 +98,7 @@
         "claude-code": 1241304505
       },
       "source": "tools/count.py",
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "handle": "jcnossen",
@@ -108,7 +130,7 @@
         "codex": 1023610094
       },
       "source": "tools/count.py",
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "handle": "titojankowski",
